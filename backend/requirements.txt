@@ -1,0 +1,12 @@
+# Python: dùng 3.11, 3.12 hoặc 3.13 (không dùng 3.14 — LlamaIndex / qdrant integration chưa khai báo hỗ trợ 3.14).
+# Tạo venv: py -3.12 -m venv .venv   hoặc   "C:\Path\To\Python312\python.exe" -m venv .venv
+# Cài: pip install -r requirements.txt
+
+python-dotenv>=1.0.0
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+httpx>=0.27.0
+qdrant-client>=1.16.0
+llama-index>=0.12.0
+llama-index-vector-stores-qdrant>=0.10.0
+llama-index-embeddings-ollama>=0.5.0

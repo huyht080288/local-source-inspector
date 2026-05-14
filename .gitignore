@@ -1,0 +1,16 @@
+# Secrets & môi trường local
+.env
+.env.local
+.env.*.local
+
+# Override cấu hình index chỉ trên máy này (tuỳ chọn)
+config/sources.local.yaml
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Qdrant data (đồng bộ với mount Docker)
+/data/qdrant/storage/

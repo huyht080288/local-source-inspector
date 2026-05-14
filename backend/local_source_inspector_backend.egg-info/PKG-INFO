@@ -1,0 +1,47 @@
+Metadata-Version: 2.4
+Name: local-source-inspector-backend
+Version: 0.1.0
+Summary: FastAPI + LlamaIndex + Qdrant + Ollama (local inspector)
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: python-dotenv>=1.0.0
+Requires-Dist: fastapi>=0.115.0
+Requires-Dist: uvicorn[standard]>=0.30.0
+Requires-Dist: httpx>=0.27.0
+Requires-Dist: qdrant-client>=1.12.0
+Requires-Dist: llama-index>=0.11.0
+Requires-Dist: llama-index-vector-stores-qdrant>=0.3.0
+Requires-Dist: llama-index-embeddings-ollama>=0.3.0
+Provides-Extra: dev
+Requires-Dist: ruff>=0.8.0; extra == "dev"
+
+# Backend (Python)
+
+## Virtual environment (`.venv`)
+
+Từ thư mục **`backend/`**:
+
+```powershell
+cd C:\D\Working\SourceTree\LC\local-source-inspector\backend
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -U pip
+pip install -r requirements.txt
+```
+
+Hoặc cài editable từ `pyproject.toml` (sau khi có package `app`):
+
+```powershell
+pip install -e ".[dev]"
+```
+
+Thư mục **`.venv/`** không commit (đã liệt kê trong `../.gitignore` pattern `.venv/`).
+
+## Biến môi trường
+
+- Sao chép `.env.example` → `.env` (hoặc dùng `.env` dev đã tạo).
+- Chạy indexer/API từ **`local-source-inspector/`** (cha của `data/`) để `QDRANT_STORAGE_PATH=./data/qdrant/storage` đúng.
+
+## Ollama & Qdrant
+
+Ollama và Qdrant phải chạy local trước khi test client (xem `../projectmng/tasks/001.md`).

@@ -1,0 +1,69 @@
+# Cấu hình gốc index + loại trừ.
+#
+# Mỗi phần tử source_roots:
+#   path         — tương đối từ thư mục local-source-inspector/ (../console_01)
+#                    HOẶC đường dẫn tuyệt đối (C:/D/Working/SourceTree/LC/console_01).
+#   repo         — id ổn định ghi vào metadata Qdrant (slug, không dấu cách).
+#   layer        — fe | be | db | shared (theo quy ước team).
+#   description  — mô tả cho người dùng / UI; có thể đưa vào prompt hoặc tooltip.
+#
+# Override máy cá nhân: config/sources.local.yaml (gitignore), merge khi chạy indexer.
+
+source_roots:
+  - path: ../console_01
+    repo: console_01
+    layer: fe
+    description: "Source Console application for ITAdmin (VB/.NET console)."
+  - path: ../mdmsolution_01
+    repo: mdmsolution_01
+    layer: be
+    description: "MDM solution — services, AMAPI, shared libraries."
+
+# Ví dụ đường dẫn tuyệt đối (bật khi cần, xóa/comment block tương đối nếu trùng):
+#  - path: "C:/D/Working/SourceTree/LC/console_01"
+#    repo: console_01
+#    layer: fe
+#    description: "Source Console application for ITAdmin"
+
+index_exclude_globs:
+  - "**/node_modules/**"
+  - "**/bin/**"
+  - "**/obj/**"
+  - "**/.git/**"
+  - "**/.vs/**"
+  - "**/packages/**"
+  - "**/TestResults/**"
+  - "**/.pytest_cache/**"
+  - "**/__pycache__/**"
+  - "**/.venv/**"
+  - "**/dist/**"
+  - "**/build/**"
+  - "**/*.user"
+  - "**/*.suo"
+  - "**/*.cache"
+
+index_exclude_extensions:
+  - ".exe"
+  - ".dll"
+  - ".pdb"
+  - ".mdb"
+  - ".lib"
+  - ".obj"
+  - ".pch"
+  - ".ilk"
+  - ".zip"
+  - ".7z"
+  - ".rar"
+  - ".png"
+  - ".jpg"
+  - ".jpeg"
+  - ".gif"
+  - ".ico"
+  - ".pdf"
+
+qdrant:
+  url: http://127.0.0.1:6333
+  storage_path: ./data/qdrant/storage
+
+ollama:
+  host: http://127.0.0.1:11434

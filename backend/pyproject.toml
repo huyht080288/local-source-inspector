@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-source-inspector-backend"
+version = "0.1.0"
+description = "FastAPI + LlamaIndex + Qdrant + Ollama (local inspector)"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "python-dotenv>=1.0.0",
+  "fastapi>=0.115.0",
+  "uvicorn[standard]>=0.30.0",
+  "httpx>=0.27.0",
+  "qdrant-client>=1.16.0",
+  "llama-index>=0.12.0",
+  "llama-index-vector-stores-qdrant>=0.10.0",
+  "llama-index-embeddings-ollama>=0.5.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "ruff>=0.8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]

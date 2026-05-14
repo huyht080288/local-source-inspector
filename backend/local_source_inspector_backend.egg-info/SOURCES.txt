@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+app/__init__.py
+local_source_inspector_backend.egg-info/PKG-INFO
+local_source_inspector_backend.egg-info/SOURCES.txt
+local_source_inspector_backend.egg-info/dependency_links.txt
+local_source_inspector_backend.egg-info/requires.txt
+local_source_inspector_backend.egg-info/top_level.txt
