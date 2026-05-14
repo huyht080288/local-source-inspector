@@ -1,0 +1,19 @@
+# Sao chép thành sources.yaml và chỉnh nếu cần.
+# Đường dẫn tính từ thư mục local-source-inspector/ (cùng cấp với console_01, mdmsolution_01).
+
+source_roots:
+  - path: ../console_01
+    repo: console_01
+    # Gợi ý map layer theo đường dẫn khi index (điều chỉnh sau cho đúng cấu trúc thật):
+    default_layer: shared
+  - path: ../mdmsolution_01
+    repo: mdmsolution_01
+    default_layer: shared
+
+# Qdrant — persist trong dự án inspector: ./data/qdrant/storage (tính từ local-source-inspector/)
+qdrant:
+  url: http://127.0.0.1:6333
+  storage_path: ./data/qdrant/storage
+
+ollama:
+  host: http://127.0.0.1:11434
