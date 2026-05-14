@@ -37,6 +37,13 @@ python -m pip install -e ".[dev]"
 
 Thư mục **`.venv/`** không commit (đã liệt kê trong `../.gitignore`).
 
+## Chunking (task 003)
+
+- Tài liệu: [`../docs/Chunking.md`](../docs/Chunking.md).
+- Module: `app.chunking` — `chunk_source_file`, `ChunkConfig`.
+- Phụ thuộc thêm: `tree-sitter-language-pack` (khai báo trong `requirements.txt` / `pyproject.toml`).
+- Xem nhanh: `python -m app.chunking --repo myrepo --layer be path\to\File.cs` (chạy từ thư mục `backend/`).
+
 ## Biến môi trường
 
 - Sao chép `.env.example` → `.env` (hoặc dùng `.env` dev đã tạo).

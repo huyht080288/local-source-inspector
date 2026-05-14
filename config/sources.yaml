@@ -10,14 +10,18 @@
 # Override máy cá nhân: config/sources.local.yaml (gitignore), merge khi chạy indexer.
 
 source_roots:
-  - path: ../console_01
+  - path: C:\D\Working\SourceTree\console_01
     repo: console_01
     layer: fe
     description: "Source Console application for ITAdmin (VB/.NET console)."
-  - path: ../mdmsolution_01
+  - path: C:\D\Working\SourceTree\aeagent_01
+    repo: aeagent_01
+    layer: fe
+    description: "Source AEAgent which is installed in android devices(Java/Kotlin)."
+  - path: C:\D\Working\SourceTree\mdmsolution_01
     repo: mdmsolution_01
     layer: be
-    description: "MDM solution — services, AMAPI, shared libraries."
+    description: "MDM solution — services, AMAPI, shared libraries(VB/.NET/c#)."
 
 # Ví dụ đường dẫn tuyệt đối (bật khi cần, xóa/comment block tương đối nếu trùng):
 #  - path: "C:/D/Working/SourceTree/LC/console_01"
