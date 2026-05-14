@@ -19,8 +19,8 @@ Cập nhật cột **Trạng thái** và **Ghi chú** mỗi khi có tiến độ
 | ID | Trạng thái | Tóm tắt | File |
 |----|------------|---------|------|
 | 001 | ✅ | Môi trường dev: Python 3.12 venv, deps, `.env`, Ollama + Qdrant local OK | [tasks/001.md](tasks/001.md) |
-| 002 | ⬜ | Cấu hình gốc mã nguồn + exclude index | [tasks/002.md](tasks/002.md) |
-| 003 | ⬜ | Chunking theo cấu trúc (hàm/lớp/module) | [tasks/003.md](tasks/003.md) |
+| 002 | ✅ | `sources.yaml`: path/repo/layer/description + exclude; `docs/SourceRoots.md`; chứng minh indexer → task 006 | [tasks/002.md](tasks/002.md) |
+| 003 | ⬜ | Chunking cấu trúc, **đa ngôn ngữ** (VB/C#/Java/Kotlin/TS/SQL/…), có fallback | [tasks/003.md](tasks/003.md) |
 | 004 | ⬜ | Pipeline embedding qua Ollama | [tasks/004.md](tasks/004.md) |
 | 005 | ⬜ | Qdrant: collection, persist, metadata payload | [tasks/005.md](tasks/005.md) |
 | 006 | ⬜ | Job index full / incremental + logging | [tasks/006.md](tasks/006.md) |
@@ -57,4 +57,5 @@ Thêm file `tasks/021.md`, … khi phát sinh việc mới; cập nhật bảng 
 
 | Ngày | Thay đổi |
 |------|----------|
-| 2026-05-14 | Task 001 ✅ — Agent verify: `backend/.venv` Python 3.12.0; `pip`/site-packages có llama-index + qdrant + ollama embed; `.env` đủ biến; `data/qdrant/storage` tồn tại; `GET http://127.0.0.1:6333/` và `GET http://127.0.0.1:11434/api/tags` trả 200. |
+| 2026-05-14 | Task 001 ✅ — Agent verify: `backend/.venv` Python 3.12.0; deps llama-index + qdrant + ollama embed; `.env` đủ biến; `data/qdrant/storage` tồn tại; `GET http://127.0.0.1:6333/` và `GET http://127.0.0.1:11434/api/tags` trả 200. |
+| 2026-05-14 | Task 002 ✅ — `config/sources.yaml`: `source_roots` (path, repo, layer, description), `index_exclude_*`, Qdrant/Ollama; `docs/SourceRoots.md`. `Test-Path` trên máy dev; chứng minh exclude khi indexer → task 006. |

@@ -13,7 +13,7 @@ Trọng tâm là xây dựng "bộ não" và khả năng truy xuất dữ liệu
 
 *   **Chỉ mục hóa mã nguồn (Indexing):**
     *   Sử dụng **LlamaIndex** hoặc **LangChain** để quét và chỉ mục hóa toàn bộ mã nguồn[cite: 1].
-    *   Thực hiện **Chunking**: Chia nhỏ mã nguồn theo cấu trúc hàm/lớp thay vì dòng văn bản thuần túy[cite: 1].
+    *   Thực hiện **Chunking**: Chia nhỏ mã nguồn theo cấu trúc hàm/lớp thay vì dòng văn bản thuần túy[cite: 1]. Mã nguồn có thể gồm **nhiều ngôn ngữ** (VB.NET, C#, Java, Kotlin, TypeScript/JavaScript, SQL, v.v.); chunking phải **định tuyến theo loại file** và có fallback khi không parse AST được[cite: 1].
     *   **Embedding**: Chuyển đổi mã nguồn thành vector thông qua các model như `nomic-embed-text` chạy trên **Ollama**[cite: 1].
     *   **Vector Database**: Lưu trữ chỉ mục vào các DB cục bộ như **ChromaDB**, **Qdrant** hoặc **FAISS**[cite: 1].
 *   **Phân tích ngữ cảnh (Contextual Analysis):**
